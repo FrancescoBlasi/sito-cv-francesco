@@ -4,7 +4,7 @@ import Timeline from "./components/Timeline";
 export default function App() {
   return (
     <div className="mx-auto max-w-5xl px-5 sm:px-8">
-      <nav className="flex flex-wrap gap-x-5 gap-y-2 py-6 text-md font-medium text-muted">
+      <nav className="flex flex-wrap gap-x-5 gap-y-2 py-6 text-sm font-medium text-muted">
         <a href="#profilo" className="hover:text-ink">
           Profilo
         </a>
