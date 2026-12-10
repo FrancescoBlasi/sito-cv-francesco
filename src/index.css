@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: 'Barlow Condensed', 'Arial Narrow' sans-serif;
+  --font-sans: 'Barlow', system-ui, sans-serif;
+  --color-paper: #eef2f7;
+  --color-ink: #142033;
+  --color-muted: #55627a;
+  --color-cobalt: #2f5bea;
+  --color-line: #cfd7e3;
+}
+
+html { scroll-behavior: smooth; }
+body { @apply bg-paper text-ink font-sans antialiased; }
+:focus-visible { outline: 2px solid var(--color-cobalt); outline-offset: 3px; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
