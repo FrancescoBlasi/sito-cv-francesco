@@ -1,7 +1,7 @@
 import React from 'react';
 import { useForm, ValidationError } from '@formspree/react';
 
-function ModuloContatti() {
+export default function ModuloContatti() {
   const [state, handleSubmit] = useForm("mqpbpbea");
   if (state.succeeded) {
       return <p>Thanks for joining!</p>;
@@ -37,4 +37,3 @@ function ModuloContatti() {
   );
 }
 
-export default ModuloContatti() 
