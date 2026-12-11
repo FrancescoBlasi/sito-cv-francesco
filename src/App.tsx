@@ -34,7 +34,7 @@ export default function App() {
         </p>
         <div className="mt-8 flex flex-wrap gap-3">
           <a
-            href="mailto:f.blasi0703@gmail.com"
+            href="#contatti"
             className="rounded-full bg-cobalt px-6 py-3 font-semibold text-white transition hover:bg-ink"
           >
             Scrivimi
@@ -128,12 +128,7 @@ export default function App() {
       </Sezione>
       <Sezione id="contatti" titolo="Contatti">
         <p className="text-lg">Disponibile per stage e posizioni junior.</p>
-        <a
-          href="mailto:f.blasi0703@gmail.com"
-          className="mt-3 inline-block font-display text-3xl font-semibold text-cobalt underline-offset-4 hover:underline sm:text-4xl"
-        >
-          f.blasi0703@gmail.com
-        </a>
+        <ModuloContatti/>
       </Sezione>
     </div>
   );
