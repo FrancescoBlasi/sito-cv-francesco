@@ -101,7 +101,7 @@ export default function App() {
           tappe={[
             {
               periodo: "2025 – oggi",
-              titolo: "Laurea in Ingegneria Informatica",
+              titolo: "Laureando in Ingegneria Informatica",
               luogo: "Università Guglielmo Marconi",
               descrizione: "Iscritto a fine 2025.",
             },
