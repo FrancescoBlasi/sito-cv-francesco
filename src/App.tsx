@@ -1,5 +1,6 @@
 import Sezione from "./components/Sezione";
 import Timeline from "./components/Timeline";
+import ModuloContatti from "./components/ModuloContatti";
 
 export default function App() {
   return (
