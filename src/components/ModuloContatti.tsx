@@ -4,7 +4,7 @@ import { useForm, ValidationError } from '@formspree/react';
 export default function ModuloContatti() {
   const [state, handleSubmit] = useForm("mqpbpbea");
   if (state.succeeded) {
-      return <p nameClass="text-lg">Thanks for joining!</p>;
+      return <p className="text-l ">Thanks for joining!</p>;
   }
   return (
     <form onSubmit={handleSubmit}>
