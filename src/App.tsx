@@ -1,5 +1,6 @@
 import Sezione from "./components/Sezione";
 import Timeline from "./components/Timeline";
+import ModuloContatti from "./components/ModuloContatti";
 
 export default function App() {
   return (
@@ -126,8 +127,7 @@ export default function App() {
           </li>
         </ul>
       </Sezione>
-      <Sezione id="contatti" titolo="Contatti">
-        <p className="text-lg">Disponibile per stage e posizioni junior.</p>
+      <Sezione id="contatti" titolo="Contattami">
         <ModuloContatti/>
       </Sezione>
     </div>
