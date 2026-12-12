@@ -13,7 +13,7 @@ export default function ModuloContatti() {
           name="email"
           required
           placeholder="Email address"
-          className="w-full rounded-lg border border-line bg-paper px-4 py-3" 
+          className="w-full rounded-lg border border-line bg-field px-4 py-3" 
         />
 
       <ValidationError prefix="Email" field="email" errors={state.errors} />
@@ -23,7 +23,7 @@ export default function ModuloContatti() {
         required
         rows={6}
         placeholder="Messaggio..."
-        className="field-sizing-content w-full min-h-[calc(3lh+26px)] max-h-[calc(6lh+26px)] rounded-lg border border-line bg-paper px-4 py-3"/>
+        className="field-sizing-content w-full min-h-[calc(3lh+26px)] max-h-[calc(6lh+26px)] rounded-lg border border-line bg-field px-4 py-3"/>
       <ValidationError prefix="Message" field="message" errors={state.errors} />
       <button
         type="submit"
