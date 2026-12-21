@@ -17,7 +17,7 @@ npm install
 npm run dev
 ```
 
-Il sito sarà disponibile su `http://localhost:5173`.
+Il sito sarà disponibile su `sito-cv-francesco.vercel.app`.
 
 ## Build di produzione
 
